@@ -1,18 +1,14 @@
 <pre style="font-family:monospace; text-align:center; font-size:18px;">
-╔═════════════════════════════════════════════════════════════════╗
-║   _   _                 _           _   _           _           ║
-║  | \ | | ___  _ __ ___ | |__   ___ | |_| | ___  ___| |_ ___     ║
-║  |  \| |/ _ \| '_ ` _ \| '_ \ / _ \| __| |/ _ \/ __| __/ __|    ║
-║  | |\  | (_) | | | | | | |_) | (_) | |_| |  __/\__ \ |_\__ \    ║
-║  |_| \_|\___/|_| |_| |_|_.__/ \___/ \__|_|\___||___/\__|___/    ║
-╚═════════════════════════════════════════════════════════════════╝
+╔═╗┌─┐┬ ┬┌─┐┬ ┬   ╔═╗┬─┐┬ ┬┬ ┬┌─┐┬─┐
+║ ╦├─┤│ ││  ├─┤   ║ ║├┬┘│ ││ │├─┤├┬┘
+╚═╝┴ ┴└─┘└─┘┴ ┴   ╚═╝┴└─└─┘└─┘┴ ┴┴└─
 </pre>
 
-**Nurdaulet Kaldybek** • Almaty, Kazakhstan • *2026‑11‑29*  
+**Nurdaulet Kaldybek** | Almaty, Kazakhstan | *2026‑11‑30*  
 
 ---  
 
-## 🔗 CONNECT  
+## 🌐 CONNECT  
 
 <div style="display:flex; gap:6px; flex-wrap:wrap; justify-content:center;">
 <a href="https://nuiway.tech"><img src="https://img.shields.io/badge/Portfolio-111827?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
@@ -26,33 +22,32 @@
 
 ---  
 
-## 🎯 MISSION  
+## ⚡ CURRENT MISSION  
 
 > *“I sculpt Java services that run at the speed of thought.”*  
 
-A backend craftsman wielding **Java 17/21**, **Spring Boot**, and **PostgreSQL**. I chase performance ghosts, weigh architectural trade‑offs, and turn hazy specs into rock‑solid, measurable systems.
+A backend artisan wielding **Java 17/21**, **Spring Boot**, and **PostgreSQL**. I hunt performance ghosts, balance architectural trade‑offs, and turn vague specs into rock‑solid, measurable systems.
 
 ---  
 
-## 📊 LIVE METRICS  
+## 📈 LIVE METRICS  
 
 | **Metric**   | **Value** | **Context**                |
 |--------------|-----------|----------------------------|
 | **RPS**      | **6 071** | Datawave k6 benchmark      |
-| **Failures** | **0 %**   | 300 concurrent VUs         |
+| **Failures**| **0 %**   | 300 concurrent VUs         |
 | **Components**| **5**   | Logging improvements @ Jigi|
 
 ---  
 
-## 📦 PROJECT SHOWCASE  
+## 🧩 PROJECT GALLERY  
 
 <details open>
 <summary><strong>⚡ Datawave – High‑frequency Time‑Series Aggregator</strong></summary>
 
-- **Goal:** Pull massive telemetry streams into PostgreSQL while staying under tight latency caps.  
-- **Result:** 6 071 RPS, 0 % error at 300 VUs; uses batched JDBC writes, background workers, daily partitions and BRIN indexes for sub‑millisecond scans.  
-- **Stack:** 
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+- **Objective:** Ingest massive telemetry streams into PostgreSQL while staying under strict latency limits.  
+- **Outcome:** 6 071 RPS, 0 % error at 300 VUs; uses batched JDBC writes, background workers, daily partitions, and BRIN indexes for sub‑millisecond scans.  
+- **Tech Stack:** <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
   <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
 - **Repo:** <a href="https://github.com/Nurdaulet-no/datawave"><strong>GitHub →</strong></a>
@@ -63,8 +58,7 @@ A backend craftsman wielding **Java 17/21**, **Spring Boot**, and **PostgreS
 
 - **Scope:** Production‑grade engine refactored for several private clients.  
 - **Highlights:** Unified catalogue & order sync across marketplaces; WhatsApp‑driven customer‑message automation; Excel‑style analytics exports.  
-- **Stack:** 
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+- **Tech Stack:** <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
   <img src="https://img.shields.io/badge/REST_API-005571?style=flat-square" alt="REST API" />
   <img src="https://img.shields.io/badge/Private_client_work-64748B?style=flat-square&logo=lock&logoColor=white" alt="Private client work" />
 - **Timeline:** Freelance · 2024‑2025
@@ -75,8 +69,7 @@ A backend craftsman wielding **Java 17/21**, **Spring Boot**, and **PostgreS
 
 - **Concept:** Capture territories on a 3‑D map without sacrificing user privacy.  
 - **Core:** PostGIS‑driven capture logic, Row‑Level Security policies, offline‑first sync via Supabase.  
-- **Stack:** 
-  <img src="https://img.shields.io/badge/PostGIS-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostGIS" />
+- **Tech Stack:** <img src="https://img.shields.io/badge/PostGIS-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostGIS" />
   <img src="https://img.shields.io/badge/Mapbox-000000?style=flat-square&logo=mapbox&logoColor=white" alt="Mapbox" />
   <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
 - **Repo:** <a href="https://github.com/Skyshmallow/qdam"><strong>GitHub →</strong></a>
@@ -87,8 +80,7 @@ A backend craftsman wielding **Java 17/21**, **Spring Boot**, and **PostgreS
 
 - **Goal:** Private & group chat with durable message history.  
 - **Features:** WebSocket + STOMP transport, JWT‑based auth, Spring Security hardening, Flyway‑managed PostgreSQL schema.  
-- **Stack:** 
-  <img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white" alt="Spring Security" />
+- **Tech Stack:** <img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white" alt="Spring Security" />
   <img src="https://img.shields.io/badge/WebSocket-111827?style=flat-square" alt="WebSocket" />
   <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT" />
 - **Repo:** <a href="https://github.com/Nurdaulet-no/cortex-chat-backend"><strong>GitHub →</strong></a>
@@ -141,7 +133,7 @@ A backend craftsman wielding **Java 17/21**, **Spring Boot**, and **PostgreS
 
 ---  
 
-## 💡 BYTE OF WISDOM  
+## 💭 BYTE OF WISDOM  
 
 > *“Premature optimization is the root of all evil.” – Donald Knuth*  
 
@@ -152,14 +144,14 @@ Measurements guide every refactor.
 ## 📜 SYSTEM LOG  
 
 ```
-[2026-11-29] Switched to a newspaper‑front‑page layout, added bold ASCII header, and reorganized projects into collapsible cards.
+[2026-11-30] Switched to a terminal‑dashboard theme, introduced collapsible project cards, and reshuffled sections for a more developer‑centric flow.
 ```
 
 ---  
 
 <div align="center">
   <h3>Last edit</h3>
-  <p>Adopted a newspaper‑front‑page theme with a bold ASCII banner and re‑structured sections for a fresh reading experience.</p>
+  <p>Moved to a terminal‑dashboard visual theme and reordered sections for a fresh developer‑centric experience.</p>
 </div>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:0F172A,50:2563EB,100:7C3AED&section=footer" alt="Footer" />
