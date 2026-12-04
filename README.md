@@ -1,19 +1,19 @@
-<pre style="font-family:monospace; text-align:center; font-size:20px;">
-┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
-┃   ███╗   ███╗██╗   ██╗██████╗ ██████╗ ███████╗ ██████╗   ┃
-┃   ████╗ ████║██║   ██║██╔══██╗██╔══██╗██╔════╝██╔═══██╗  ┃
-┃   ██╔████╔██║██║   ██║██████╔╝██████╔╝█████╗  ██║   ██║  ┃
-┃   ██║╚██╔╝██║██║   ██║██╔═══╝ ██╔══██╗██╔══╝  ██║   ██║  ┃
-┃   ██║ ╚═╝ ██║╚██████╔╝██║     ██║  ██║███████╗╚██████╔╝  ┃
-┃   ╚═╝     ╚═╝ ╚═════╝ ╚═╝     ╚═╝  ╚═╝╚══════╝ ╚═════╝   ┃
-┃                Nurdaulet Kaldybek – Almaty, Kazakhstan   ┃
-┃                           2026‑12‑03                     ┃
-┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+<pre style="font-family:monospace; text-align:center; font-size:18px;">
+╔═════════════════════════════════════════════════════════╗
+║ ███╗   ███╗██╗   ██╗██████╗ ██████╗ ███████╗ ██████╗   ║
+║ ████╗ ████║██║   ██║██╔══██╗██╔══██╗██╔════╝██╔═══██╗  ║
+║ ██╔████╔██║██║   ██║██████╔╝██████╔╝█████╗  ██║   ██║  ║
+║ ██║╚██╔╝██║██║   ██║██╔═══╝ ██╔══██╗██╔══╝  ██║   ██║  ║
+║ ██║ ╚═╝ ██║╚██████╔╝██║     ██║  ██║███████╗╚██████╔╝  ║
+║ ╚═╝     ╚═╝ ╚═════╝ ╚═╝     ╚═╝  ╚═╝╚══════╝ ╚═════╝   ║
+║                 Nurdaulet Kaldybek – Almaty, Kazakhstan ║
+║                         2026‑12‑04                     ║
+╚═════════════════════════════════════════════════════════╝
 </pre>
 
 ---  
 
-## 🌐 CONNECT
+## 🎮 COMMAND CENTER  
 
 <div style="display:flex; gap:6px; flex-wrap:wrap; justify-content:center;">
 <a href="https://nuiway.tech"><img src="https://img.shields.io/badge/Portfolio-111827?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
@@ -27,31 +27,31 @@
 
 ---  
 
-## 🗞️ OVERVIEW
+## 📖 PROFILE  
 
 > “I sculpt Java services that run at the speed of thought.”  
 
-A backend artisan wielding **Java 17/21**, **Spring Boot**, and **PostgreSQL**. I hunt performance ghosts, balance architectural trade‑offs, and turn vague specs into rock‑solid, measurable systems.
+A backend craftsman fluent in **Java 17/21**, **Spring Boot**, and **PostgreSQL**. I hunt performance spectres, juggle architectural trade‑offs, and turn hazy specs into rock‑solid, measurable systems.
 
 ---  
 
-## 📈 QUICK STATS
+## 📊 METRICS  
 
-| **Metric**   | **Value** | **Context**               |
-|--------------|-----------|---------------------------|
-| **RPS**      | **6 071** | Datawave k6 benchmark     |
-| **Failures** | **0 %**   | 300 concurrent VUs        |
-| **Components** | **5**   | Logging improvements @ Jigi |
+| **Metric**      | **Value** | **Context**               |
+|----------------|-----------|---------------------------|
+| **RPS**        | **6 071** | Datawave k6 benchmark     |
+| **Failures**   | **0 %**   | 300 concurrent VUs        |
+| **Components**| **5**     | Logging improvements @ Jigi |
 
 ---  
 
-## 🛠️ PROJECT GALLERY  
+## 📁 PROJECT ARCHIVE  
 
 <details open>
 <summary><strong>⚡ Datawave – High‑frequency Time‑Series Aggregator</strong></summary>
 
-- **Purpose:** Ingest massive telemetry streams into PostgreSQL while keeping latency below a tight threshold.  
-- **Outcome:** 6 071 RPS, 0 % error at 300 VUs; achieved via batched JDBC writes, background workers, daily partitions, and BRIN indexes for sub‑millisecond scans.  
+- **Goal:** Ingest massive telemetry streams into PostgreSQL while staying under a strict latency ceiling.  
+- **Result:** 6 071 RPS, 0 % error at 300 VUs; achieved via batched JDBC writes, background workers, daily partitions, and BRIN indexes for sub‑millisecond scans.  
 - **Stack:** <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
   <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
@@ -93,7 +93,7 @@ A backend artisan wielding **Java 17/21**, **Spring Boot**, and **PostgreSQL
 
 ---  
 
-## 🗂️ PROFESSIONAL JOURNEY  
+## 🗺️ EXPERIENCE MAP  
 
 | **Period** | **Role** | **Key Contributions** |
 |------------|----------|------------------------|
@@ -102,7 +102,7 @@ A backend artisan wielding **Java 17/21**, **Spring Boot**, and **PostgreSQL
 
 ---  
 
-## ⚙️ TOOLBOX  
+## 🧰 GEAR  
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=java,spring,postgres,redis,kafka,elasticsearch,docker,maven,git,linux&perline=10" alt="Java, Spring, PostgreSQL, Redis, Kafka, Elasticsearch, Docker, Maven, Git, Linux" />
@@ -114,14 +114,14 @@ A backend artisan wielding **Java 17/21**, **Spring Boot**, and **PostgreSQL
 
 ---  
 
-## 🎓 ACADEMIC BACKGROUND  
+## 🎓 EDUCATION  
 
 **Suleyman Demirel University** – B.Sc. Computer Science  
 <sub>2022‑2026 · Kazakhstan</sub>
 
 ---  
 
-## 🗣️ LANGUAGES  
+## 🌐 LANGUAGES  
 
 - Kazakh — Native  
 - Russian — Fluent  
@@ -129,7 +129,7 @@ A backend artisan wielding **Java 17/21**, **Spring Boot**, and **PostgreSQL
 
 ---  
 
-## 📬 CALL TO ACTION  
+## 📨 CALL TO ACTION  
 
 <div align="center">
   <h3>Ready to forge high‑performance Java back‑ends together?</h3>
@@ -138,7 +138,7 @@ A backend artisan wielding **Java 17/21**, **Spring Boot**, and **PostgreSQL
 
 ---  
 
-## 💡 DAILY INSIGHT  
+## 💭 DAILY INSIGHT  
 
 > *“Premature optimization is the root of all evil.” – Donald Knuth*  
 
@@ -146,17 +146,17 @@ Measurements guide every refactor.
 
 ---  
 
-## 🖥️ SYSTEM LOG  
+## 📟 SYSTEM LOG  
 
 ```
-[2026-12-03] Switched to a terminal‑style theme, added ASCII box header, reordered sections, and gave each project its own <details> block for a cleaner scroll experience.
+[2026-12-04] Swapped terminal‑style header for a retro‑arcade frame, renamed sections, added an ASCII “arcade cabinet” vibe, and kept all factual data unchanged.
 ```
 
 ---  
 
 <div align="center">
   <h3>Last edit</h3>
-  <p>Re‑styled as a terminal‑themed profile with boxed header and reordered sections for a crisp, code‑centric feel.</p>
+  <p>Switched to a retro‑arcade visual theme and re‑ordered sections for a fresh, game‑like experience.</p>
 </div>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:0F172A,50:2563EB,100:7C3AED&section=footer" alt="Footer" />
