@@ -1,19 +1,22 @@
 <pre style="font-family:monospace; text-align:center; font-size:18px;">
-╔═════════════════════════════════════════════════════════╗
-║ ███╗   ███╗██╗   ██╗██████╗ ██████╗ ███████╗ ██████╗   ║
-║ ████╗ ████║██║   ██║██╔══██╗██╔══██╗██╔════╝██╔═══██╗  ║
-║ ██╔████╔██║██║   ██║██████╔╝██████╔╝█████╗  ██║   ██║  ║
-║ ██║╚██╔╝██║██║   ██║██╔═══╝ ██╔══██╗██╔══╝  ██║   ██║  ║
-║ ██║ ╚═╝ ██║╚██████╔╝██║     ██║  ██║███████╗╚██████╔╝  ║
-║ ╚═╝     ╚═╝ ╚═════╝ ╚═╝     ╚═╝  ╚═╝╚══════╝ ╚═════╝   ║
-║                 Nurdaulet Kaldybek – Almaty, Kazakhstan ║
-║                         2026‑12‑04                     ║
-╚═════════════════════════════════════════════════════════╝
+      /\    
+     /  \   
+    /🚀 \  
+   /______\ 
+   |      |   ███╗   ███╗██╗   ██╗██████╗ ██████╗ ███████╗ ██████╗   
+   |      |   ████╗ ████║██║   ██║██╔══██╗██╔══██╗██╔════╝██╔═══██╗  
+   |      |   ██╔████╔██║██║   ██║██████╔╝██████╔╝█████╗  ██║   ██║  
+   |      |   ██║╚██╔╝██║██║   ██║██╔═══╝ ██╔══██╗██╔══╝  ██║   ██║  
+   |      |   ██║ ╚═╝ ██║╚██████╔╝██║     ██║  ██║███████╗╚██████╔╝  
+   |______|   ╚═╝     ╚═╝ ╚═════╝ ╚═╝     ╚═╝  ╚═╝╚══════╝ ╚═════╝   
+   |      |   Nurdaulet Kaldybek – Almaty, Kazakhstan                 
+   |      |   2026‑12‑05                                                
+   |______|                                                              
 </pre>
 
 ---  
 
-## 🎮 COMMAND CENTER  
+## 🚀 MISSION BRIEF  
 
 <div style="display:flex; gap:6px; flex-wrap:wrap; justify-content:center;">
 <a href="https://nuiway.tech"><img src="https://img.shields.io/badge/Portfolio-111827?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
@@ -27,15 +30,15 @@
 
 ---  
 
-## 📖 PROFILE  
+## 🪐 PROFILE  
 
-> “I sculpt Java services that run at the speed of thought.”  
+> “I forge Java services that think faster than the speed of light.”  
 
-A backend craftsman fluent in **Java 17/21**, **Spring Boot**, and **PostgreSQL**. I hunt performance spectres, juggle architectural trade‑offs, and turn hazy specs into rock‑solid, measurable systems.
+Seasoned backend engineer specializing in **Java 17/21**, **Spring Boot**, and **PostgreSQL**. I chase down performance ghosts, balance architectural trade‑offs, and transform vague specs into rock‑solid, measurable systems.
 
 ---  
 
-## 📊 METRICS  
+## 📈 METRICS  
 
 | **Metric**      | **Value** | **Context**               |
 |----------------|-----------|---------------------------|
@@ -45,13 +48,13 @@ A backend craftsman fluent in **Java 17/21**, **Spring Boot**, and **Postgre
 
 ---  
 
-## 📁 PROJECT ARCHIVE  
+## 🛸 PROJECT ARCHIVE  
 
 <details open>
 <summary><strong>⚡ Datawave – High‑frequency Time‑Series Aggregator</strong></summary>
 
-- **Goal:** Ingest massive telemetry streams into PostgreSQL while staying under a strict latency ceiling.  
-- **Result:** 6 071 RPS, 0 % error at 300 VUs; achieved via batched JDBC writes, background workers, daily partitions, and BRIN indexes for sub‑millisecond scans.  
+- **Objective:** Pull in massive telemetry streams and persist them in PostgreSQL while respecting a tight latency budget.  
+- **Outcome:** 6 071 RPS with **0 %** errors at 300 virtual users; achieved through batched JDBC writes, background workers, daily partitions, and BRIN indexes delivering sub‑millisecond scans.  
 - **Stack:** <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
   <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
@@ -61,8 +64,8 @@ A backend craftsman fluent in **Java 17/21**, **Spring Boot**, and **Postgre
 <details>
 <summary><strong>🛒 E‑commerce Platform – Multi‑Client Commerce Backend</strong></summary>
 
-- **Scope:** Production‑grade engine refactored for several private clients.  
-- **Highlights:** Unified catalogue & order sync across marketplaces; WhatsApp‑driven customer‑message automation; Excel‑style analytics exports.  
+- **Scope:** Production‑grade engine rebuilt for several private clients.  
+- **Highlights:** Unified catalogue & order synchronization across marketplaces, WhatsApp‑driven customer‑messaging automation, and Excel‑style analytics exports.  
 - **Stack:** <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
   <img src="https://img.shields.io/badge/REST_API-005571?style=flat-square" alt="REST API" />
   <img src="https://img.shields.io/badge/Private_client_work-64748B?style=flat-square&logo=lock&logoColor=white" alt="Private client work" />
@@ -72,8 +75,8 @@ A backend craftsman fluent in **Java 17/21**, **Spring Boot**, and **Postgre
 <details>
 <summary><strong>🗺️ QDAM – Privacy‑First GPS Strategy Game</strong></summary>
 
-- **Concept:** Capture territories on a 3‑D map without compromising user privacy.  
-- **Core:** PostGIS‑driven capture logic, Row‑Level Security policies, offline‑first sync via Supabase.  
+- **Concept:** Capture territories on a 3‑D map while preserving user privacy.  
+- **Core:** PostGIS‑driven capture logic, Row‑Level Security policies, and offline‑first sync via Supabase.  
 - **Stack:** <img src="https://img.shields.io/badge/PostGIS-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostGIS" />
   <img src="https://img.shields.io/badge/Mapbox-000000?style=flat-square&logo=mapbox&logoColor=white" alt="Mapbox" />
   <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
@@ -121,7 +124,7 @@ A backend craftsman fluent in **Java 17/21**, **Spring Boot**, and **Postgre
 
 ---  
 
-## 🌐 LANGUAGES  
+## 🌍 LANGUAGES  
 
 - Kazakh — Native  
 - Russian — Fluent  
@@ -129,16 +132,16 @@ A backend craftsman fluent in **Java 17/21**, **Spring Boot**, and **Postgre
 
 ---  
 
-## 📨 CALL TO ACTION  
+## 📞 CALL TO ACTION  
 
 <div align="center">
-  <h3>Ready to forge high‑performance Java back‑ends together?</h3>
+  <h3>Ready to launch high‑performance Java back‑ends together?</h3>
   <a href="mailto:nurdaqt@gmail.com"><img src="https://img.shields.io/badge/Contact_me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact me" /></a>
 </div>
 
 ---  
 
-## 💭 DAILY INSIGHT  
+## 💡 DAILY INSIGHT  
 
 > *“Premature optimization is the root of all evil.” – Donald Knuth*  
 
@@ -146,17 +149,17 @@ Measurements guide every refactor.
 
 ---  
 
-## 📟 SYSTEM LOG  
+## 🖥️ SYSTEM LOG  
 
 ```
-[2026-12-04] Swapped terminal‑style header for a retro‑arcade frame, renamed sections, added an ASCII “arcade cabinet” vibe, and kept all factual data unchanged.
+[2026-12-05] Swapped retro‑arcade frame for a rocket‑launch motif, shuffled section order, and refreshed prose while preserving all factual data.
 ```
 
 ---  
 
 <div align="center">
   <h3>Last edit</h3>
-  <p>Switched to a retro‑arcade visual theme and re‑ordered sections for a fresh, game‑like experience.</p>
+  <p>Re‑themed with a rocket motif and reordered sections for a launch‑pad vibe.</p>
 </div>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:0F172A,50:2563EB,100:7C3AED&section=footer" alt="Footer" />
