@@ -1,16 +1,12 @@
 <pre style="font-family:monospace; text-align:center; font-size:18px;">
-      .---.       
-     /  _  \      
-    |  / \  |     
-    | |   | |   ███╗   ███╗██╗   ██╗██████╗ ██████╗ ███████╗ ██████╗   
-    |  \_/  |   ████╗ ████║██║   ██║██╔══██╗██╔══██╗██╔════╝██╔═══██╗  
-     \_____ /   ██╔████╔██║██║   ██║██████╔╝██████╔╝█████╗  ██║   ██║  
-   __|_____|__  ██║╚██╔╝██║██║   ██║██╔═══╝ ██╔══██╗██╔══╝  ██║   ██║  
-  /___________\ ██║ ╚═╝ ██║╚██████╔╝██║     ██║  ██║███████╗╚██████╔╝  
-  \___________/ ╚═╝     ╚═╝ ╚═════╝ ╚═╝     ╚═╝  ╚═╝╚══════╝ ╚═════╝   
-      |   |      Nurdaulet Kaldybek – Almaty, Kazakhstan                 
-      |   |      2026‑12‑05                                                
-      `---`                                                              
+   ____  _   _                 _           _       
+  |  _ \| |_| |__   ___  _ __ | |_ ___  __| | ___  
+  | | | | __| '_ \ / _ \| '_ \| __/ _ \/ _` |/ _ \ 
+  | |_| | |_| | | | (_) | | | | ||  __/ (_| | (_) |
+  |____/ \__|_| |_|\___/|_| |_|\__\___|\__,_|\___/ 
+                                                
+   🚀 Backend Engineer – Almaty, Kazakhstan
+   📅 2026‑12‑07
 </pre>
 
 ---  
@@ -29,15 +25,15 @@
 
 ---  
 
-## 🧭 ABOUT ME  
+## 🧭 MISSION BRIEF  
 
 > “I forge Java services that think faster than the speed of light.”  
 
-Backend engineer with a penchant for **Java 17/21**, **Spring Boot**, and **PostgreSQL**. I hunt performance ghosts, balance architectural trade‑offs, and turn vague specs into measurable, rock‑solid systems.
+Backend engineer specializing in **Java 17/21**, **Spring Boot**, and **PostgreSQL**. I hunt performance ghosts, balance architectural trade‑offs, and turn vague specs into rock‑solid, measurable systems.
 
 ---  
 
-## 🚦 METRICS  
+## 🚦 LIVE METRICS  
 
 | **Metric**      | **Value** | **Context**               |
 |----------------|-----------|---------------------------|
@@ -47,7 +43,7 @@ Backend engineer with a penchant for **Java 17/21**, **Spring Boot**, and **
 
 ---  
 
-## 📂 PROJECT LOG  
+## 📂 OPERATIONS LOG  
 
 <details open>
 <summary><strong>⚡ Datawave – High‑frequency Time‑Series Aggregator</strong></summary>
@@ -95,7 +91,7 @@ Backend engineer with a penchant for **Java 17/21**, **Spring Boot**, and **
 
 ---  
 
-## 🗓️ EXPERIENCE  
+## 🗓️ PROFESSIONAL EXPERIENCE  
 
 | **Period** | **Role** | **Key Contributions** |
 |------------|----------|------------------------|
@@ -151,14 +147,21 @@ Measurements guide every refactor.
 ## 🔧 SYSTEM LOG  
 
 ```
+[2026-12-07] Swapped newspaper layout for a mission‑control theme, added a concise header, reordered sections, and injected a “Thought of the Day” placeholder while preserving all facts.
 [2026-12-05] Swapped retro‑arcade frame for a terminal‑style motif, reshuffled sections, and gave the prose a newsroom tone while keeping all facts intact.
 ```
 
 ---  
 
+## 🛰️ THOUGHT OF THE DAY  
+
+*“The future belongs to those who prepare for it today.” – Malcolm X*
+
+---  
+
 <div align="center">
   <h3>Last edit</h3>
-  <p>Shifted to a newspaper‑style layout with a terminal header and reordered sections for a fresh editorial feel.</p>
+  <p>Applied a mission‑control visual theme, reordered content, and added a Thought of the Day section.</p>
 </div>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:0F172A,50:2563EB,100:7C3AED&section=footer" alt="Footer" />
