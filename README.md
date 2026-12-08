@@ -1,17 +1,17 @@
-<pre style="font-family:monospace; text-align:center; font-size:18px;">
-   ____  _   _                 _           _       
-  |  _ \| |_| |__   ___  _ __ | |_ ___  __| | ___  
-  | | | | __| '_ \ / _ \| '_ \| __/ _ \/ _` |/ _ \ 
-  | |_| | |_| | | | (_) | | | | ||  __/ (_| | (_) |
-  |____/ \__|_| |_|\___/|_| |_|\__\___|\__,_|\___/ 
-                                                
-   🚀 Backend Engineer – Almaty, Kazakhstan
-   📅 2026‑12‑07
+<pre style="font-family:monospace; text-align:center; font-size:20px;">
+   _____ _                 _    _                 _ 
+  |_   _| |__   __ _  __ _| | _(_)_ __   __ _ ___| |
+    | | | '_ \ / _` |/ _` | |/ / | '_ \ / _` / __| |
+    | | | | | | (_| | (_| |   <| | | | | (_| \__ \_|
+    |_| |_| |_|\__,_|\__, |_|\_\_|_| |_|\__, |___(_)
+                     |___/               |___/       
+🚀  Backend Engineer • Almaty, Kazakhstan
+📅  2026‑12‑08
 </pre>
 
 ---  
 
-## 📊 DAILY DASHBOARD  
+## 📡 TODAY’S CONSOLE  
 
 <div style="display:flex; gap:6px; flex-wrap:wrap; justify-content:center;">
 <a href="https://nuiway.tech"><img src="https://img.shields.io/badge/Portfolio-111827?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
@@ -25,15 +25,15 @@
 
 ---  
 
-## 🧭 MISSION BRIEF  
+## 🛰️ MISSION STATEMENT  
 
 > “I forge Java services that think faster than the speed of light.”  
 
-Backend engineer specializing in **Java 17/21**, **Spring Boot**, and **PostgreSQL**. I hunt performance ghosts, balance architectural trade‑offs, and turn vague specs into rock‑solid, measurable systems.
+Specialist in **Java 17/21**, **Spring Boot**, and **PostgreSQL**. I hunt performance ghosts, balance architectural trade‑offs, and turn vague specs into rock‑solid, measurable systems.
 
 ---  
 
-## 🚦 LIVE METRICS  
+## 📈 LIVE METRICS  
 
 | **Metric**      | **Value** | **Context**               |
 |----------------|-----------|---------------------------|
@@ -43,7 +43,7 @@ Backend engineer specializing in **Java 17/21**, **Spring Boot**, and **Post
 
 ---  
 
-## 📂 OPERATIONS LOG  
+## 📂 PROJECT LOG  
 
 <details open>
 <summary><strong>⚡ Datawave – High‑frequency Time‑Series Aggregator</strong></summary>
@@ -91,7 +91,7 @@ Backend engineer specializing in **Java 17/21**, **Spring Boot**, and **Post
 
 ---  
 
-## 🗓️ PROFESSIONAL EXPERIENCE  
+## 🗓️ PROFESSIONAL TIMELINE  
 
 | **Period** | **Role** | **Key Contributions** |
 |------------|----------|------------------------|
@@ -100,7 +100,7 @@ Backend engineer specializing in **Java 17/21**, **Spring Boot**, and **Post
 
 ---  
 
-## ⚙️ TOOLBOX  
+## 🛠️ TOOLKIT  
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=java,spring,postgres,redis,kafka,elasticsearch,docker,maven,git,linux&perline=10" alt="Java, Spring, PostgreSQL, Redis, Kafka, Elasticsearch, Docker, Maven, Git, Linux" />
@@ -112,14 +112,14 @@ Backend engineer specializing in **Java 17/21**, **Spring Boot**, and **Post
 
 ---  
 
-## 🎓 ACADEMIA  
+## 🎓 ACADEMIC BASE  
 
 **Suleyman Demirel University** – B.Sc. Computer Science  
 <sub>2022‑2026 · Kazakhstan</sub>
 
 ---  
 
-## 🗣️ LANGUAGES  
+## 🌐 LANGUAGES  
 
 - Kazakh — Native  
 - Russian — Fluent  
@@ -127,16 +127,16 @@ Backend engineer specializing in **Java 17/21**, **Spring Boot**, and **Post
 
 ---  
 
-## 📬 REACH OUT  
+## 📬 CONTACT CENTER  
 
 <div align="center">
-  <h3>Ready to launch high‑performance Java back‑ends together?</h3>
+  <h3>Ready to launch a high‑performance Java backend?</h3>
   <a href="mailto:nurdaqt@gmail.com"><img src="https://img.shields.io/badge/Contact_me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact me" /></a>
 </div>
 
 ---  
 
-## 📝 QUICK TIP  
+## 🧩 QUICK NOTE  
 
 > *“Premature optimization is the root of all evil.” – Donald Knuth*  
 
@@ -147,13 +147,12 @@ Measurements guide every refactor.
 ## 🔧 SYSTEM LOG  
 
 ```
-[2026-12-07] Swapped newspaper layout for a mission‑control theme, added a concise header, reordered sections, and injected a “Thought of the Day” placeholder while preserving all facts.
-[2026-12-05] Swapped retro‑arcade frame for a terminal‑style motif, reshuffled sections, and gave the prose a newsroom tone while keeping all facts intact.
+[2026-12-08] Switched to a “space‑mission console” visual theme, added ASCII header, re‑ordered sections, and introduced a new “Contact Center” label while preserving every factual element.
 ```
 
 ---  
 
-## 🛰️ THOUGHT OF THE DAY  
+## 🌌 THOUGHT OF THE DAY  
 
 *“The future belongs to those who prepare for it today.” – Malcolm X*
 
@@ -161,7 +160,7 @@ Measurements guide every refactor.
 
 <div align="center">
   <h3>Last edit</h3>
-  <p>Applied a mission‑control visual theme, reordered content, and added a Thought of the Day section.</p>
+  <p>Switched to a “space‑mission console” visual theme, added ASCII header, re‑ordered sections, and introduced a new “Contact Center” label while preserving every factual element.</p>
 </div>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:0F172A,50:2563EB,100:7C3AED&section=footer" alt="Footer" />
