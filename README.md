@@ -1,20 +1,28 @@
 <pre style="font-family:monospace; text-align:center; font-size:20px;">
-   ███╗   ███╗ ██████╗ ███████╗██╗   ██╗██╗███╗   ███╗
-   ████╗ ████║██╔═══██╗██╔════╝██║   ██║██║████╗ ████║
-   ██╔████╔██║██║   ██║█████╗  ██║   ██║██║██╔████╔██║
-   ██║╚██╔╝██║██║   ██║██╔══╝  ╚██╗ ██╔╝██║██║╚██╔╝██║
-   ██║ ╚═╝ ██║╚██████╔╝███████╗ ╚████╔╝ ██║██║ ╚═╝ ██║
-   ╚═╝     ╚═╝ ╚═════╝ ╚══════╝  ╚═══╝  ╚═╝╚═╝     ╚═╝
-   Backend Engineer • Almaty, Kazakhstan • 2026‑12‑09
+╔════════════════════════════════════════════════════════════╗
+║   ███╗   ███╗ ██████╗ ███████╗██╗   ██╗██╗███╗   ███╗      ║
+║   ████╗ ████║██╔═══██╗██╔════╝██║   ██║██║████╗ ████║      ║
+║   ██╔████╔██║██║   ██║█████╗  ██║   ██║██║██╔████╔██║      ║
+║   ██║╚██╔╝██║██║   ██║██╔══╝  ╚██╗ ██╔╝██║██║╚██╔╝██║      ║
+║   ██║ ╚═╝ ██║╚██████╔╝███████╗ ╚████╔╝ ██║██║ ╚═╝ ██║      ║
+║   ╚═╝     ╚═╝ ╚═════╝ ╚══════╝  ╚═══╝  ╚═╝╚═╝     ╚═╝      ║
+║   Backend Engineer • Almaty, Kazakhstan • 2026‑12‑09      ║
+╚════════════════════════════════════════════════════════════╝
 </pre>
 
----  
+---
 
-## 🗞️ HEADLINE  
+## 💻 `whoami`
 
-> “I craft Java services that sprint faster than a photon in fiber.”  
+```
+Nurdaulet Kaldybek
+```
 
-Specialist in **Java 17/21**, **Spring Boot**, **PostgreSQL**. I chase performance phantoms, balance architectural trade‑offs, and turn vague specs into rock‑solid, measurable systems.
+## 🌐 `echo $LOCATION`
+
+```
+Almaty, Kazakhstan
+```
 
 ---  
 
@@ -32,17 +40,17 @@ Specialist in **Java 17/21**, **Spring Boot**, **PostgreSQL**. I chase perfo
 
 ---  
 
-## 📈 LIVE METRICS  
+## 📊 `cat /metrics/performance.txt`
 
-| **Metric**   | **Value** | **Context**                |
-|--------------|-----------|----------------------------|
-| **RPS**      | **6 071** | Datawave k6 benchmark      |
-| **Failures** | **0 %**   | 300 concurrent VUs         |
-| **Components**| **5**    | Logging improvements @ Jigi |
+| **Metric**      | **Value** | **Context**                |
+|-----------------|-----------|----------------------------|
+| **RPS**         | **6 071** | Datawave k6 benchmark      |
+| **Failures**    | **0 %**   | 300 concurrent VUs         |
+| **Components** | **5**     | Logging improvements @ Jigi |
 
 ---  
 
-## 🎬 PROJECT SHOWCASE  
+## 🚀 PROJECT SHOWCASE  
 
 <details open>
 <summary><strong>⚡ Datawave – High‑frequency Time‑Series Aggregator</strong></summary>
@@ -90,7 +98,7 @@ Specialist in **Java 17/21**, **Spring Boot**, **PostgreSQL**. I chase perfo
 
 ---  
 
-## 📅 PROFESSIONAL TIMELINE  
+## 📜 PROFESSIONAL TIMELINE  
 
 | **Period** | **Role** | **Key Contributions** |
 |------------|----------|------------------------|
@@ -118,7 +126,7 @@ Specialist in **Java 17/21**, **Spring Boot**, **PostgreSQL**. I chase perfo
 
 ---  
 
-## 🌐 LANGUAGES  
+## 🌍 LANGUAGES  
 
 - Kazakh — Native  
 - Russian — Fluent  
@@ -146,7 +154,7 @@ Measurements guide every refactor.
 ## 🔧 SYSTEM LOG  
 
 ```
-[2026-12-11] Switched to a newspaper‑style layout, added box‑drawing header, reordered sections, and refreshed tone while keeping all factual content intact.
+[2026-12-12] Swapped newspaper layout for a terminal‑session style, added box‑drawing header, reordered sections, and gave the prose a command‑line vibe while preserving all factual content.
 ```
 
 ---  
@@ -159,7 +167,7 @@ Measurements guide every refactor.
 
 <div align="center">
   <h3>Last edit</h3>
-  <p>Switched to a newspaper‑style layout, added box‑drawing header, reordered sections, and refreshed tone while keeping all factual content intact.</p>
+  <p>Swapped newspaper layout for a terminal‑session style, added box‑drawing header, reordered sections, and gave the prose a command‑line vibe while preserving all factual content.</p>
 </div>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:0F172A,50:2563EB,100:7C3AED&section=footer" alt="Footer" />
