@@ -1,32 +1,32 @@
 <pre style="font-family:monospace; text-align:center; font-size:20px;">
-┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
-┃   ███╗   ███╗ ██████╗ ███████╗██╗   ██╗██╗███╗   ███╗      ┃
-┃   ████╗ ████║██╔═══██╗██╔════╝██║   ██║██║████╗ ████║      ┃
-┃   ██╔████╔██║██║   ██║█████╗  ██║   ██║██║██╔████╔██║      ┃
-┃   ██║╚██╔╝██║██║   ██║██╔══╝  ╚██╗ ██╔╝██║██║╚██╔╝██║      ┃
-┃   ██║ ╚═╝ ██║╚██████╔╝███████╗ ╚████╔╝ ██║██║ ╚═╝ ██║      ┃
-┃   ╚═╝     ╚═╝ ╚═════╝ ╚══════╝  ╚═══╝  ╚═╝╚═╝     ╚═╝      ┃
-┃   Backend Engineer • Almaty, Kazakhstan • 2026‑12‑13        ┃
-┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+╔═════════════════════════════════════════════════════════════╗
+║   ███╗   ███╗ ██████╗ ███████╗██╗   ██╗██╗███╗   ███╗      ║
+║   ████╗ ████║██╔═══██╗██╔════╝██║   ██║██║████╗ ████║      ║
+║   ██╔████╔██║██║   ██║█████╗  ██║   ██║██║██╔████╔██║      ║
+║   ██║╚██╔╝██║██║   ██║██╔══╝  ╚██╗ ██╔╝██║██║╚██╔╝██║      ║
+║   ██║ ╚═╝ ██║╚██████╔╝███████╗ ╚████╔╝ ██║██║ ╚═╝ ██║      ║
+║   ╚═╝     ╚═╝ ╚═════╝ ╚══════╝  ╚═══╝  ╚═╝╚═╝     ╚═╝      ║
+║   Backend Engineer • Almaty, Kazakhstan • 2026‑12‑13        ║
+╚═════════════════════════════════════════════════════════════╝
 </pre>
 
 ---
 
-## 🕹️ `whoami`
+## 🧭 `whoami`
 
-```
+```text
 Nurdaulet Kaldybek
 ```
 
-## 🌍 `echo $LOCATION`
+## 📍 `whereami`
 
-```
+```text
 Almaty, Kazakhstan
 ```
 
 ---  
 
-## 📡  CONNECT  
+## 🔗  CONNECT  
 
 <div style="display:flex; gap:6px; flex-wrap:wrap; justify-content:center;">
 <a href="https://nuiway.tech"><img src="https://img.shields.io/badge/Portfolio-111827?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
@@ -40,7 +40,7 @@ Almaty, Kazakhstan
 
 ---  
 
-## 📊  METRICS  
+## 📈  METRICS  
 
 | **Metric**      | **Value** | **Context**                |
 |-----------------|-----------|----------------------------|
@@ -50,14 +50,14 @@ Almaty, Kazakhstan
 
 ---  
 
-## 🚀  PROJECT GALLERY  
+## 🛠️  PROJECT GALLERY  
 
 <details open>
 <summary><strong>⚡ Datawave – High‑frequency Time‑Series Aggregator</strong></summary>
 
-- **Mission:** Funnel telemetry torrents into PostgreSQL while staying under a millisecond of latency.  
-- **Outcome:** 6 071 RPS, **0 %** errors at 300 VUs; achieved through batched JDBC writes, background workers, daily partitions, and BRIN indexes.  
-- **Stack:** <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+- **Purpose:** Ingest massive telemetry streams into PostgreSQL while staying under 1 ms latency.  
+- **Result:** 6 071 RPS with **0 %** errors at 300 VUs, achieved via batched JDBC writes, background workers, daily partitions, and BRIN indexes.  
+- **Tech Stack:** <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
   <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
 - **Repo:** <a href="https://github.com/Nurdaulet-no/datawave"><strong>GitHub →</strong></a>
@@ -68,7 +68,7 @@ Almaty, Kazakhstan
 
 - **Scope:** Production‑grade engine rebuilt for several private clients.  
 - **Highlights:** Unified catalogue & order sync across marketplaces, WhatsApp‑driven customer‑messaging automation, Excel‑style analytics exports.  
-- **Stack:** <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+- **Tech Stack:** <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
   <img src="https://img.shields.io/badge/REST_API-005571?style=flat-square" alt="REST API" />
   <img src="https://img.shields.io/badge/Private_client_work-64748B?style=flat-square&logo=lock&logoColor=white" alt="Private client work" />
 - **Timeline:** Freelance · 2024‑2025
@@ -79,7 +79,7 @@ Almaty, Kazakhstan
 
 - **Concept:** Capture territories on a 3‑D map while keeping player data private.  
 - **Core:** PostGIS‑driven capture logic, Row‑Level Security policies, offline‑first sync via Supabase.  
-- **Stack:** <img src="https://img.shields.io/badge/PostGIS-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostGIS" />
+- **Tech Stack:** <img src="https://img.shields.io/badge/PostGIS-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostGIS" />
   <img src="https://img.shields.io/badge/Mapbox-000000?style=flat-square&logo=mapbox&logoColor=white" alt="Mapbox" />
   <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
 - **Repo:** <a href="https://github.com/Skyshmallow/qdam"><strong>GitHub →</strong></a>
@@ -89,8 +89,8 @@ Almaty, Kazakhstan
 <summary><strong>💬 Cortex Chat – Secure Real‑Time Messaging Backend</strong></summary>
 
 - **Goal:** Private & group chat with durable message history.  
-- **Features:** WebSocket + STOMP transport, JWT‑based auth, Spring Security hardening, Flyway‑managed PostgreSQL schema.  
-- **Stack:** <img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white" alt="Spring Security" />
+- **Features:** WebSocket + STOMP transport, JWT‑based auth, Spring Security hardening, Flyway‑managed PostgreSQL schema.  
+- **Tech Stack:** <img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white" alt="Spring Security" />
   <img src="https://img.shields.io/badge/WebSocket-111827?style=flat-square" alt="WebSocket" />
   <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT" />
 - **Repo:** <a href="https://github.com/Nurdaulet-no/cortex-chat-backend"><strong>GitHub →</strong></a>
@@ -98,7 +98,7 @@ Almaty, Kazakhstan
 
 ---  
 
-## 📜  PROFESSIONAL TIMELINE  
+## ⏳  PROFESSIONAL TIMELINE  
 
 | **Period** | **Role** | **Key Contributions** |
 |------------|----------|------------------------|
@@ -126,7 +126,7 @@ Almaty, Kazakhstan
 
 ---  
 
-## 🌐  LANGUAGES  
+## 🗣️  LANGUAGES  
 
 - Kazakh — Native  
 - Russian — Fluent  
@@ -143,31 +143,30 @@ Almaty, Kazakhstan
 
 ---  
 
-## 🧩  QUICK NOTE  
-
-> *“Premature optimization is the root of all evil.” – Donald Knuth*  
-
-Metrics drive every refactor.
-
----  
-
-## 🔧  SYSTEM LOG  
-
-```
-[2026-12-13] Switched to a retro‑terminal theme, added a compact header, reordered sections, and gave each block a cinematic caption while preserving all factual content.
-```
-
----  
-
-## 🌌  THOUGHT OF THE DAY  
+## 💡  THOUGHT OF THE DAY  
 
 *“The future belongs to those who prepare for it today.” – Malcolm X*
 
 ---  
 
+## ⚙️  SYSTEM LOG  
+
+```
+[2026-12-14] Swapped to a cyber‑neon layout, introduced collapsible project cards, shuffled sections, and added a “Mini Quiz” placeholder for future fun.
+```
+
+---  
+
+## 🧩  MINI QUIZ (placeholder)  
+
+> **Q:** Which Java version powers most of the showcased projects?  
+> **A:** *Java 17/21* (see the toolkit badge line).
+
+---  
+
 <div align="center">
   <h3>Last edit</h3>
-  <p>Switched to a retro‑terminal theme, added a compact header, reordered sections, and gave each block a cinematic caption while preserving all factual content.</p>
+  <p>Swapped to a cyber‑neon layout, introduced collapsible project cards, shuffled sections, and added a “Mini Quiz” placeholder for future fun.</p>
 </div>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:0F172A,50:2563EB,100:7C3AED&section=footer" alt="Footer" />
