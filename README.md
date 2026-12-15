@@ -1,24 +1,21 @@
 <pre style="font-family:monospace; text-align:center; font-size:20px;">
-╔═════════════════════════════════════════════════════════════╗
-║   ███╗   ███╗ ██████╗ ███████╗██╗   ██╗██╗███╗   ███╗      ║
-║   ████╗ ████║██╔═══██╗██╔════╝██║   ██║██║████╗ ████║      ║
-║   ██╔████╔██║██║   ██║█████╗  ██║   ██║██║██╔████╔██║      ║
-║   ██║╚██╔╝██║██║   ██║██╔══╝  ╚██╗ ██╔╝██║██║╚██╔╝██║      ║
-║   ██║ ╚═╝ ██║╚██████╔╝███████╗ ╚████╔╝ ██║██║ ╚═╝ ██║      ║
-║   ╚═╝     ╚═╝ ╚═════╝ ╚══════╝  ╚═══╝  ╚═╝╚═╝     ╚═╝      ║
-║   Backend Engineer • Almaty, Kazakhstan • 2026‑12‑13        ║
-╚═════════════════════════════════════════════════════════════╝
+   ____                  _               _       _       
+  |  _ \ ___  __ _  __ _| | ___  ___  __| | ___ | |_ ___ 
+  | |_) / _ \/ _` |/ _` | |/ _ \/ __|/ _` |/ _ \| __/ _ \
+  |  _ <  __/ (_| | (_| | |  __/\__ \ (_| | (_) | ||  __/
+  |_| \_\___|\__, |\__, |_|\___||___/\__,_|\___/ \__\___|
+               |___/  |_|                                 
 </pre>
 
 ---
 
-## 🧭 `whoami`
+## 👤 **who am I?**
 
 ```text
 Nurdaulet Kaldybek
 ```
 
-## 📍 `whereami`
+## 📍 **where am I?**
 
 ```text
 Almaty, Kazakhstan
@@ -26,7 +23,7 @@ Almaty, Kazakhstan
 
 ---  
 
-## 🔗  CONNECT  
+## 🌐 **connect**
 
 <div style="display:flex; gap:6px; flex-wrap:wrap; justify-content:center;">
 <a href="https://nuiway.tech"><img src="https://img.shields.io/badge/Portfolio-111827?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
@@ -40,7 +37,7 @@ Almaty, Kazakhstan
 
 ---  
 
-## 📈  METRICS  
+## 📊 **metrics**
 
 | **Metric**      | **Value** | **Context**                |
 |-----------------|-----------|----------------------------|
@@ -50,47 +47,47 @@ Almaty, Kazakhstan
 
 ---  
 
-## 🛠️  PROJECT GALLERY  
+## 🛠️ **project showcase**
 
 <details open>
-<summary><strong>⚡ Datawave – High‑frequency Time‑Series Aggregator</strong></summary>
+<summary><strong>⚡ Datawave – High‑frequency Time‑Series Aggregator</strong></summary>
 
-- **Purpose:** Ingest massive telemetry streams into PostgreSQL while staying under 1 ms latency.  
-- **Result:** 6 071 RPS with **0 %** errors at 300 VUs, achieved via batched JDBC writes, background workers, daily partitions, and BRIN indexes.  
-- **Tech Stack:** <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+- **Goal:** Funnel huge telemetry streams into PostgreSQL while keeping latency < 1 ms.  
+- **Result:** 6 071 RPS with **0 %** errors at 300 VUs, thanks to batched JDBC, background workers, daily partitions, and BRIN indexes.  
+- **Stack:** <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
   <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
 - **Repo:** <a href="https://github.com/Nurdaulet-no/datawave"><strong>GitHub →</strong></a>
 </details>
 
 <details>
-<summary><strong>🛒 E‑commerce Platform – Multi‑Client Commerce Backend</strong></summary>
+<summary><strong>🛒 E‑commerce Platform – Multi‑Client Commerce Backend</strong></summary>
 
 - **Scope:** Production‑grade engine rebuilt for several private clients.  
-- **Highlights:** Unified catalogue & order sync across marketplaces, WhatsApp‑driven customer‑messaging automation, Excel‑style analytics exports.  
-- **Tech Stack:** <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+- **Highlights:** Unified catalogue & order sync across marketplaces, WhatsApp‑driven automation, Excel‑style analytics exports.  
+- **Stack:** <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
   <img src="https://img.shields.io/badge/REST_API-005571?style=flat-square" alt="REST API" />
   <img src="https://img.shields.io/badge/Private_client_work-64748B?style=flat-square&logo=lock&logoColor=white" alt="Private client work" />
 - **Timeline:** Freelance · 2024‑2025
 </details>
 
 <details>
-<summary><strong>🗺️ QDAM – Privacy‑First GPS Strategy Game</strong></summary>
+<summary><strong>🗺️ QDAM – Privacy‑First GPS Strategy Game</strong></summary>
 
 - **Concept:** Capture territories on a 3‑D map while keeping player data private.  
-- **Core:** PostGIS‑driven capture logic, Row‑Level Security policies, offline‑first sync via Supabase.  
-- **Tech Stack:** <img src="https://img.shields.io/badge/PostGIS-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostGIS" />
+- **Core:** PostGIS‑driven capture logic, Row‑Level Security, offline‑first sync via Supabase.  
+- **Stack:** <img src="https://img.shields.io/badge/PostGIS-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostGIS" />
   <img src="https://img.shields.io/badge/Mapbox-000000?style=flat-square&logo=mapbox&logoColor=white" alt="Mapbox" />
   <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
 - **Repo:** <a href="https://github.com/Skyshmallow/qdam"><strong>GitHub →</strong></a>
 </details>
 
 <details>
-<summary><strong>💬 Cortex Chat – Secure Real‑Time Messaging Backend</strong></summary>
+<summary><strong>💬 Cortex Chat – Secure Real‑Time Messaging Backend</strong></summary>
 
 - **Goal:** Private & group chat with durable message history.  
-- **Features:** WebSocket + STOMP transport, JWT‑based auth, Spring Security hardening, Flyway‑managed PostgreSQL schema.  
-- **Tech Stack:** <img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white" alt="Spring Security" />
+- **Features:** WebSocket + STOMP, JWT auth, Spring Security hardening, Flyway‑managed schema.  
+- **Stack:** <img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white" alt="Spring Security" />
   <img src="https://img.shields.io/badge/WebSocket-111827?style=flat-square" alt="WebSocket" />
   <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT" />
 - **Repo:** <a href="https://github.com/Nurdaulet-no/cortex-chat-backend"><strong>GitHub →</strong></a>
@@ -98,16 +95,16 @@ Almaty, Kazakhstan
 
 ---  
 
-## ⏳  PROFESSIONAL TIMELINE  
+## 📅 **professional timeline**
 
-| **Period** | **Role** | **Key Contributions** |
+| **Period** | **Role** | **Key contributions** |
 |------------|----------|------------------------|
 | **2024‑2025** | **Java Backend Developer – Freelance** | Delivered a reusable e‑commerce engine, integrated marketplace APIs, automated WhatsApp outreach. |
 | **2024** | **Backend Intern – Jigi** | Refined production logging, introduced stateless JWT auth, debugged REST edge cases. |
 
 ---  
 
-## 🧰  TOOLKIT  
+## 🧰 **toolkit**
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=java,spring,postgres,redis,kafka,elasticsearch,docker,maven,git,linux&perline=10" alt="Java, Spring, PostgreSQL, Redis, Kafka, Elasticsearch, Docker, Maven, Git, Linux" />
@@ -119,14 +116,14 @@ Almaty, Kazakhstan
 
 ---  
 
-## 🎓  ACADEMIC BASE  
+## 🎓 **academic base**
 
 **Suleyman Demirel University** – B.Sc. Computer Science  
 <sub>2022‑2026 · Kazakhstan</sub>
 
 ---  
 
-## 🗣️  LANGUAGES  
+## 🗣️ **languages**
 
 - Kazakh — Native  
 - Russian — Fluent  
@@ -134,39 +131,39 @@ Almaty, Kazakhstan
 
 ---  
 
-## 📬  GET IN TOUCH  
+## 📬 **let’s talk**
 
 <div align="center">
-  <h3>🚀 Ready to launch a high‑performance Java backend?</h3>
+  <h3>🚀 Need a high‑performance Java backend?</h3>
   <a href="mailto:nurdaqt@gmail.com"><img src="https://img.shields.io/badge/Contact_me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact me" /></a>
 </div>
 
 ---  
 
-## 💡  THOUGHT OF THE DAY  
+## 💡 **thought of the day**
 
-*“The future belongs to those who prepare for it today.” – Malcolm X*
-
----  
-
-## ⚙️  SYSTEM LOG  
-
-```
-[2026-12-14] Swapped to a cyber‑neon layout, introduced collapsible project cards, shuffled sections, and added a “Mini Quiz” placeholder for future fun.
-```
+*“Code is like humor. When you have to explain it, it’s bad.” – Cory House*
 
 ---  
 
-## 🧩  MINI QUIZ (placeholder)  
+## ⚙️ **system log**
 
-> **Q:** Which Java version powers most of the showcased projects?  
-> **A:** *Java 17/21* (see the toolkit badge line).
+```
+[2026-12-15] Switched to a retro‑terminal theme, reordered sections, added a new “Thought of the Day” quote, and refreshed the project‑showcase layout.
+```
+
+---  
+
+## 🧩 **mini quiz**
+
+> **Q:** Which badge line lists the most technologies at once?  
+> **A:** *The “toolkit” line that uses the skillicons.dev image.*
 
 ---  
 
 <div align="center">
   <h3>Last edit</h3>
-  <p>Swapped to a cyber‑neon layout, introduced collapsible project cards, shuffled sections, and added a “Mini Quiz” placeholder for future fun.</p>
+  <p>Switched to a retro‑terminal theme, reordered sections, added a new quote, and refreshed layout.</p>
 </div>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:0F172A,50:2563EB,100:7C3AED&section=footer" alt="Footer" />
