@@ -1,34 +1,34 @@
 <pre style="font-family:monospace; text-align:center; font-size:24px;">
-   ____                  _               _       _       
-  |  _ \ ___  __ _  __ _| | ___  ___  __| | ___ | |_ ___ 
-  | |_) / _ \/ _` |/ _` | |/ _ \/ __|/ _` |/ _ \| __/ _ \
-  |  _ <  __/ (_| | (_| | |  __/\__ \ (_| | (_) | ||  __/
-  |_| \_\___|\__, |\__, |_|\___||___/\__,_|\___/ \__\___|
-               |___/  |_|                                 
+ _   _                 _            _   _                 
+| \ | | ___  _ __ ___ | |__   ___  | |_| |__   ___ _ __   
+|  \| |/ _ \| '_ ` _ \| '_ \ / _ \ | __| '_ \ / _ \ '__|  
+| |\  | (_) | | | | | | |_) |  __/ | |_| | | |  __/ |     
+|_| \_|\___/|_| |_| |_|_.__/ \___|  \__|_| |_|\___|_|     
+                                                        
 </pre>
 
 ---
 
-## 🎬 **Opening Scene**
+### 🎮 **Boot Sequence**
 
-*In the bustling tech studios of Almaty, a Java virtuoso scripts high‑performance back‑ends.*  
-
-```text
-Name:   Nurdaulet Kaldybek
-Role:   Java Backend Developer (Open to new challenges)
+```
+$ whoami
+Nurdaulet Kaldybek
+$ echo $ROLE
+Java Backend Developer (open to new challenges)
 ```
 
 ---
 
-## 🌍 **Location Set‑Piece**
+### 🌐 **Coordinates**
 
-```text
-Almaty, Kazakhstan
+```
+Location: Almaty, Kazakhstan
 ```
 
 ---
 
-## 📡 **Signal Boosters**
+### 📡 **Comm Links**
 
 <div style="display:flex; gap:6px; flex-wrap:wrap; justify-content:center;">
 <a href="https://nuiway.tech"><img src="https://img.shields.io/badge/Portfolio-111827?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
@@ -42,24 +42,24 @@ Almaty, Kazakhstan
 
 ---
 
-## 📈 **Performance Metrics**
+### 📊 **Benchmark Snapshot**
 
-| **Metric**      | **Value** | **Context**                |
-|-----------------|-----------|----------------------------|
-| **RPS**         | **6 071** | Datawave k6 benchmark      |
-| **Failures**    | **0 %**   | 300 concurrent VUs         |
-| **Components** | **5**     | Logging improvements @ Jigi |
+| Metric       | Value | Context                     |
+|--------------|-------|-----------------------------|
+| **RPS**      | **6 071** | Datawave k6 benchmark |
+| **Failures** | **0 %**   | 300 concurrent VUs    |
+| **Components**| **5**   | Logging improvements @ Jigi |
 
 ---
 
-## 🎞️ **Project Showcase** *(click to expand)*
+### 📂 **Projects** *(expand for details)*
 
-<details open>
+<details>
 <summary><strong>⚡ Datawave – High‑frequency Time‑Series Aggregator</strong></summary>
 
-- **Mission:** Ingest massive telemetry streams into PostgreSQL while keeping latency below **1 ms**.  
-- **Outcome:** Achieved **6 071 RPS** with **0 %** error at **300 VUs** using batched JDBC, background workers, daily partitions, and BRIN indexes.  
-- **Tech Stack:** <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+- **Objective:** Pull massive telemetry into PostgreSQL while staying under **1 ms** latency.  
+- **Result:** **6 071 RPS** with **0 %** error at **300 VUs** using batched JDBC, background workers, daily partitions, and BRIN indexes.  
+- **Stack:** <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
   <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
 - **Repo:** <a href="https://github.com/Nurdaulet-no/datawave"><strong>GitHub →</strong></a>
@@ -70,7 +70,7 @@ Almaty, Kazakhstan
 
 - **Scope:** Re‑engineered a production‑grade engine for several private clients.  
 - **Highlights:** Unified catalogue & order sync across marketplaces, WhatsApp‑driven automation, Excel‑style analytics exports.  
-- **Tech Stack:** <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+- **Stack:** <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
   <img src="https://img.shields.io/badge/REST_API-005571?style=flat-square" alt="REST API" />
   <img src="https://img.shields.io/badge/Private_client_work-64748B?style=flat-square&logo=lock&logoColor=white" alt="Private client work" />
 - **Timeline:** Freelance · 2024‑2025
@@ -81,7 +81,7 @@ Almaty, Kazakhstan
 
 - **Concept:** Capture territories on a 3‑D map while preserving player privacy.  
 - **Core:** PostGIS‑driven capture logic, Row‑Level Security, offline‑first sync via Supabase.  
-- **Tech Stack:** <img src="https://img.shields.io/badge/PostGIS-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostGIS" />
+- **Stack:** <img src="https://img.shields.io/badge/PostGIS-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostGIS" />
   <img src="https://img.shields.io/badge/Mapbox-000000?style=flat-square&logo=mapbox&logoColor=white" alt="Mapbox" />
   <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
 - **Repo:** <a href="https://github.com/Skyshmallow/qdam"><strong>GitHub →</strong></a>
@@ -92,7 +92,7 @@ Almaty, Kazakhstan
 
 - **Goal:** Provide private & group chat with durable message history.  
 - **Features:** WebSocket + STOMP, JWT auth, Spring Security hardening, Flyway‑managed schema migrations.  
-- **Tech Stack:** <img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white" alt="Spring Security" />
+- **Stack:** <img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white" alt="Spring Security" />
   <img src="https://img.shields.io/badge/WebSocket-111827?style=flat-square" alt="WebSocket" />
   <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT" />
 - **Repo:** <a href="https://github.com/Nurdaulet-no/cortex-chat-backend"><strong>GitHub →</strong></a>
@@ -100,16 +100,16 @@ Almaty, Kazakhstan
 
 ---
 
-## 🗓️ **Professional Timeline**
+### ⏳ **Career Timeline**
 
-| **Period** | **Role** | **Key Contributions** |
-|------------|----------|------------------------|
-| **2024‑2025** | **Java Backend Developer – Freelance** | Delivered a reusable e‑commerce engine, integrated marketplace APIs, automated WhatsApp outreach. |
-| **2024** | **Backend Intern – Jigi** | Refined production logging, introduced stateless JWT auth, debugged REST edge cases. |
+| Period      | Role                               | Contributions |
+|-------------|------------------------------------|---------------|
+| **2024‑2025** | Java Backend Developer – Freelance | Delivered reusable e‑commerce engine, integrated marketplace APIs, automated WhatsApp outreach |
+| **2024**      | Backend Intern – Jigi               | Refined production logging, introduced stateless JWT auth, debugged REST edge cases |
 
 ---
 
-## 🛠️ **Toolbox**
+### 🧰 **Toolkit**
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=java,spring,postgres,redis,kafka,elasticsearch,docker,maven,git,linux&perline=10" alt="Java, Spring, PostgreSQL, Redis, Kafka, Elasticsearch, Docker, Maven, Git, Linux" />
@@ -121,14 +121,14 @@ Almaty, Kazakhstan
 
 ---
 
-## 🎓 **Academic Base**
+### 🎓 **Education**
 
 **Suleyman Demirel University** – B.Sc. Computer Science  
 <sub>2022‑2026 · Kazakhstan</sub>
 
 ---
 
-## 🗣️ **Languages**
+### 🗣️ **Languages**
 
 - Kazakh — Native  
 - Russian — Fluent  
@@ -136,7 +136,7 @@ Almaty, Kazakhstan
 
 ---
 
-## 📩 **Let’s Talk**
+### 📬 **Open Channel**
 
 <div align="center">
   <h3>🚀 Need a high‑performance Java backend?</h3>
@@ -145,21 +145,21 @@ Almaty, Kazakhstan
 
 ---
 
-## 💭 **Thought of the Day**
+### 💡 **Quote of the Day**
 
 *“Code is like humor. When you have to explain it, it’s bad.” – Cory House*
 
 ---
 
-## 📜 **System Log**
+### 📜 **System Log**
 
 ```
-[2026-12-16] Adopted a cinematic‑trailer theme, shuffled section order, gave each project a “mission” narrative, and refreshed the badge bar.
+[2026-12-16] Switched to a retro‑terminal layout, added collapsible project blocks, and turned the intro into a boot‑sequence.
 ```
 
 ---
 
-## ❓ **Mini Quiz**
+### ❓ **Mini Quiz**
 
 > **Q:** Which badge line lists the most technologies at once?  
 > **A:** *The “toolbox” line that uses the skillicons.dev image.*
@@ -168,7 +168,7 @@ Almaty, Kazakhstan
 
 <div align="center">
   <h3>Last edit</h3>
-  <p>Switched to a cinematic‑trailer theme and re‑narrated projects as missions.</p>
+  <p>Adopted a retro‑terminal theme with collapsible projects and a boot‑sequence intro.</p>
 </div>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:0F172A,50:2563EB,100:7C3AED&section=footer" alt="Footer" />
