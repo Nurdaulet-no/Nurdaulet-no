@@ -7,9 +7,13 @@
                                  Java Backend Engineer       
 </pre>
 
+<div style="text-align:center; margin-top:12px;">
+  <code>>> system_status: <span style="color:#22c55e;">online</span> | user@profile:~$</code>
+</div>
+
 ---  
 
-## 🌐 **Contact Console**
+## 📞 **Contact Console**
 
 <div style="display:flex; gap:6px; flex-wrap:wrap; justify-content:center;">
 <a href="https://nuiway.tech"><img src="https://img.shields.io/badge/Portfolio-111827?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
@@ -23,23 +27,23 @@
 
 ---  
 
-## 📊 **Benchmark Log (Datawave)**
+## 📊 **Load‑Test Summary (Datawave)**
 
-| Metric          | Value | Test Conditions                         |
-|-----------------|-------|-----------------------------------------|
-| **RPS**         | **6 071** | k6 load test, 300 concurrent VUs        |
-| **Failure Rate**| **0 %**   | 300 concurrent VUs, steady traffic      |
-| **Components** | **5**   | Logging overhaul @ Jigi                |
+| Metric          | Value | Conditions                              |
+|-----------------|-------|----------------------------------------|
+| **RPS**         | **6 071** | k6 load test, 300 concurrent VUs       |
+| **Failure Rate**| **0 %**   | 300 concurrent VUs, steady traffic     |
+| **Components** | **5**   | Logging overhaul @ Jigi               |
 
 ---  
 
-## 🛰️ **Mission‑Critical Projects**  
+## 🚀 **Mission‑Critical Projects**
 
-<details>
+<details open>
 <summary><strong>⚡ Datawave – High‑Freq Time‑Series Ingestion</strong></summary>
 
 - **Objective:** Stream telemetry into PostgreSQL with sub‑millisecond latency.  
-- **Outcome:** Sustained **6 071 RPS**, **0 %** failures at **300 VUs** using batch JDBC, worker pools, daily partitions, and BRIN indexes.  
+- **Outcome:** Sustained **6 071 RPS**, **0 %** failures at **300 VUs** using batch JDBC, worker pools, daily partitions, and BRIN indexes.  
 - **Stack:** <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
   <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
@@ -135,7 +139,7 @@
 ## 📜 **System Log**
 
 ```
-[2026-12-18] Switched to a space‑mission console theme; transformed sections into launch‑pad panels.
+[2026-12-19] Switched to retro‑terminal theme; reorganized layout, added <details> panels, and refreshed headings.
 ```
 
 ---  
@@ -149,7 +153,7 @@
 
 <div align="center">
   <h3>Last edit</h3>
-  <p>Re‑styled the profile as a space‑mission console, changed headings and layout while preserving all factual content.</p>
+  <p>Adopted a retro‑terminal visual style, reordered sections, and wrapped projects in collapsible panels while keeping all factual data intact.</p>
 </div>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:0F172A,50:2563EB,100:7C3AED&section=footer" alt="Footer" />
