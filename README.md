@@ -1,21 +1,18 @@
-<pre style="font-family:monospace; text-align:center; font-size:20px;">
-      /\        
-     /  \       
-    /🚀 \      
-   /______\     
-   |  _  |      
-   | | | |      
-   | | | |   Java Backend Engineer
-   |_| |_|      
+<pre style="font-family:monospace; text-align:center; font-size:24px;">
+   ___  __          __          __   _     
+  / _ )/ /____ ____/ /__  ___  / /__| |____
+ / _  / __/ -_) __/ / _ \/ _ \/ / -_) /___/
+/____/\__/\__/_/ /_/\___/_//_/_/\__/_/     
+                                          
 </pre>
 
-<div style="text-align:center; margin-top:12px;">
+<div style="text-align:center; margin-top:8px;">
   <code>▶ system_status: <span style="color:#22c55e;">online</span> | console@profile:~$</code>
 </div>
 
 ---  
 
-## 📡 **Contact Console**
+## 🗂️ **Directory**
 
 <div style="display:flex; gap:6px; flex-wrap:wrap; justify-content:center;">
 <a href="https://nuiway.tech"><img src="https://img.shields.io/badge/Portfolio-111827?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
@@ -29,7 +26,7 @@
 
 ---  
 
-## 📊 **Telemetry Summary (Datawave)**
+## 📈 **Metrics Dashboard**
 
 | Metric          | Value | Test Conditions |
 |-----------------|-------|-----------------|
@@ -39,13 +36,13 @@
 
 ---  
 
-## 🚀 **Mission‑Critical Projects**
+## 🗂️ **Portfolio**
 
 <details open>
 <summary><strong>⚡ Datawave – High‑Freq Time‑Series Ingestion</strong></summary>
 
-- **Mission Goal:** Funnel telemetry into PostgreSQL with sub‑millisecond latency.  
-- **Result:** Sustained **6 071 RPS**, **0 %** failure at **300 VUs** via batch JDBC, worker pools, daily partitions, and BRIN indexes.  
+- **Goal:** Pipe telemetry into PostgreSQL with sub‑millisecond latency.  
+- **Result:** Sustained **6 071 RPS**, **0 %** failure at **300 VUs** using batch JDBC, worker pools, daily partitions, and BRIN indexes.  
 - **Stack:** <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
   <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
@@ -55,8 +52,8 @@
 <details>
 <summary><strong>🛒 E‑commerce Engine – Multi‑Client Backend</strong></summary>
 
-- **Mission Scope:** Re‑architect a production‑grade commerce core for several private clients.  
-- **Key Achievements:** Unified catalogue & order sync across marketplaces, WhatsApp‑driven order automation, Excel‑style analytics exports.  
+- **Scope:** Re‑architect a production‑grade commerce core for several private clients.  
+- **Highlights:** Unified catalogue & order sync across marketplaces, WhatsApp‑driven order automation, Excel‑style analytics exports.  
 - **Stack:** <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
   <img src="https://img.shields.io/badge/REST_API-005571?style=flat-square" alt="REST API" />
   <img src="https://img.shields.io/badge/Private_client_work-64748B?style=flat-square&logo=lock&logoColor=white" alt="Private client work" />
@@ -87,7 +84,7 @@
 
 ---  
 
-## 📅 **Career Chronology**
+## 📜 **Experience Timeline**
 
 | Period | Role | Highlights |
 |--------|------|------------|
@@ -96,7 +93,7 @@
 
 ---  
 
-## 🛠️ **Core Toolbelt**
+## 🛠️ **Toolbelt**
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=java,spring,postgres,redis,kafka,elasticsearch,docker,maven,git,linux&perline=10" alt="Java, Spring, PostgreSQL, Redis, Kafka, Elasticsearch, Docker, Maven, Git, Linux" />
@@ -123,10 +120,10 @@
 
 ---  
 
-## 📣 **Mission Call**
+## 📣 **Call to Action**
 
 <div align="center">
-  <h3>🚀 Need a high‑performance Java backend?</h3>
+  <h3>🚀 Looking for a high‑performance Java backend specialist?</h3>
   <a href="mailto:nurdaqt@gmail.com"><img src="https://img.shields.io/badge/Contact_me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact me" /></a>
 </div>
 
@@ -141,7 +138,7 @@
 ## 📜 **System Log**
 
 ```
-[2026-12-20] Switched to “space‑mission” theme; turned projects into collapsible mission logs, added ASCII rocket header, and refreshed contact console.
+[2026-12-21] Switched to “retro‑newspaper” theme; added ASCII banner, reordered sections, turned project cards into classic collapsibles, refreshed call‑to‑action.
 ```
 
 ---  
@@ -149,13 +146,13 @@
 ## ❓ **Trivia**
 
 > **Q:** Which badge line packs the most tech at once?  
-> **A:** The “Core Toolbelt” line that pulls the skillicons.dev sprite.
+> **A:** The “Toolbelt” line that pulls the skillicons.dev sprite.
 
 ---  
 
 <div align="center">
   <h3>Last edit</h3>
-  <p>Adopted a space‑mission visual theme, re‑styled headings, and reorganized content while preserving all factual data.</p>
+  <p>Adopted a retro‑newspaper visual theme, reordered sections, and gave a fresh voice while keeping all factual data intact.</p>
 </div>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:0F172A,50:2563EB,100:7C3AED&section=footer" alt="Footer" />
