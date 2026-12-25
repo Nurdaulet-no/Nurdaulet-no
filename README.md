@@ -1,20 +1,19 @@
 <pre style="font-family:monospace; text-align:center; font-size:24px;">
-      /\      
-     /  \     
-    / 🚀 \    
-   /______\   
-   |      |   
-   |  🛰️  |   
-   |______|   
+      .---.
+     /_____\
+    |   🚀   |
+    |_______|
+   /|_______|\ 
+  ( )       ( )
 </pre>
 
 <div style="text-align:center; margin-top:8px;">
-  <code>🛰️ status: <span style="color:#22c55e;">online</span> | console@orbit:~$</code>
+  <code>🚀 status: <span style="color:#22c55e;">online</span> | console@orbital‑hub:~$</code>
 </div>
 
 ---  
 
-## 📡 **Contact Beacon**
+## 📡 Contact Beacon
 
 <div style="display:flex; gap:6px; flex-wrap:wrap; justify-content:center;">
 <a href="https://nuiway.tech"><img src="https://img.shields.io/badge/Portfolio-111827?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
@@ -28,57 +27,57 @@
 
 ---  
 
-## 📊 **Mission Dashboard**
+## 📊 Telemetry Dashboard
 
-| Parameter       | Value | Conditions |
-|-----------------|-------|------------|
-| **RPS**         | **6 071** | k6 load test, 300 concurrent VUs |
-| **Failure Rate**| **0 %**   | 300 concurrent VUs, steady traffic |
-| **Components** | **5**   | Logging overhaul @ Jigi |
+| Metric            | Value | Test Conditions |
+|-------------------|-------|-----------------|
+| **RPS**           | **6 071** | k6 load test, 300 concurrent VUs |
+| **Failure Rate** | **0 %**   | 300 concurrent VUs, steady traffic |
+| **Components**   | **5**     | Logging overhaul @ Jigi |
 
 ---  
 
-## 🚀 **Missions**
+## 🚀 Mission Log
 
 <details open>
-<summary><strong>⚡ Datawave – High‑Freq Time‑Series Ingestion</strong></summary>
+<summary><strong>⚡ Datawave – High‑Freq Time‑Series Ingestion</strong></summary>
 
-- **Objective:** Pipe telemetry into PostgreSQL with sub‑millisecond latency.  
-- **Outcome:** Sustained **6 071 RPS**, **0 %** failures at **300 VUs** using batch JDBC, worker pools, daily partitions, and BRIN indexes.  
-- **Stack:** <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+- **Goal:** Stream telemetry into PostgreSQL with sub‑millisecond latency.  
+- **Result:** Stable **6 071 RPS**, **0 %** failures at **300 VUs** using batch JDBC, worker pools, daily partitions, and BRIN indexes.  
+- **Tech Stack:** <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
   <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
 - **Repo:** <a href="httpshttps://github.com/Nurdaulet-no/datawave"><strong>GitHub →</strong></a>
 </details>
 
 <details>
-<summary><strong>🛒 E‑commerce Engine – Multi‑Client Backend</strong></summary>
+<summary><strong>🛒 E‑commerce Engine – Multi‑Client Backend</strong></summary>
 
 - **Scope:** Re‑architect a production‑grade commerce core for several private clients.  
 - **Highlights:** Unified catalogue & order sync across marketplaces, WhatsApp‑driven order automation, Excel‑style analytics exports.  
-- **Stack:** <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+- **Tech Stack:** <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
   <img src="https://img.shields.io/badge/REST_API-005571?style=flat-square" alt="REST API" />
   <img src="https://img.shields.io/badge/Private_client_work-64748B?style=flat-square&logo=lock&logoColor=white" alt="Private client work" />
 - **Timeline:** Freelance · 2024‑2025
 </details>
 
 <details>
-<summary><strong>🗺️ QDAM – Privacy‑First GPS Strategy Game</strong></summary>
+<summary><strong>🗺️ QDAM – Privacy‑First GPS Strategy Game</strong></summary>
 
 - **Concept:** Capture territories on a 3‑D map while keeping player locations private.  
 - **Core:** PostGIS‑driven capture logic, Row‑Level Security, offline‑first sync via Supabase.  
-- **Stack:** <img src="https://img.shields.io/badge/PostGIS-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostGIS" />
+- **Tech Stack:** <img src="https://img.shields.io/badge/PostGIS-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostGIS" />
   <img src="https://img.shields.io/badge/Mapbox-000000?style=flat-square&logo=mapbox&logoColor=white" alt="Mapbox" />
   <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
 - **Repo:** <a href="https://github.com/Skyshmallow/qdam"><strong>GitHub →</strong></a>
 </details>
 
 <details>
-<summary><strong>💬 Cortex Chat – Secure Real‑Time Messaging</strong></summary>
+<summary><strong>💬 Cortex Chat – Secure Real‑Time Messaging</strong></summary>
 
-- **Goal:** Provide private and group chat with durable message history.  
+- **Goal:** Private & group chat with durable message history.  
 - **Features:** WebSocket + STOMP transport, JWT auth, Spring Security hardening, Flyway‑managed migrations.  
-- **Stack:** <img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white" alt="Spring Security" />
+- **Tech Stack:** <img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white" alt="Spring Security" />
   <img src="https://img.shields.io/badge/WebSocket-111827?style=flat-square" alt="WebSocket" />
   <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT" />
 - **Repo:** <a href="https://github.com/Nurdaulet-no/cortex-chat-backend"><strong>GitHub →</strong></a>
@@ -86,7 +85,7 @@
 
 ---  
 
-## 📅 **Flight Log**
+## 📅 Flight Log
 
 | Period | Role | Achievements |
 |--------|------|--------------|
@@ -95,7 +94,7 @@
 
 ---  
 
-## 🛠️ **Equipment**
+## 🛠️ Toolkit
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=java,spring,postgres,redis,kafka,elasticsearch,docker,maven,git,linux&perline=10" alt="Java, Spring, PostgreSQL, Redis, Kafka, Elasticsearch, Docker, Maven, Git, Linux" />
@@ -107,14 +106,14 @@
 
 ---  
 
-## 🎓 **Training Academy**
+## 🎓 Training Academy
 
 **Suleyman Demirel University** – B.Sc. Computer Science  
 <sub>2022‑2026 · Kazakhstan</sub>
 
 ---  
 
-## 🌍 **Languages**
+## 🌍 Languages
 
 - Kazakh — Native  
 - Russian — Fluent  
@@ -122,39 +121,39 @@
 
 ---  
 
-## 📡 **Open for Docking**
+## 📡 Open for Docking
 
 <div align="center">
-  <h3>🚀 Need a high‑performance Java backend specialist?</h3>
+  <h3>🚀 Seeking a high‑performance Java backend specialist?</h3>
   <a href="mailto:nurdaqt@gmail.com"><img src="https://img.shields.io/badge/Contact_me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact me" /></a>
 </div>
 
 ---  
 
-## 💭 **Propulsion Quote**
+## 💭 Quote of the Day
 
 *“Premature optimization is the root of all evil… unless it yields 6 k RPS.”*  
 
 ---  
 
-## 📜 **System Log**
+## 📜 System Log
 
 ```
-[2026-12-24] Switched to a space‑mission visual theme, reshuffled sections, added “Propulsion Quote”, and refreshed wording while preserving every fact.
+[2026-12-25] Swapped to a retro‑terminal visual theme, shuffled sections, added “Quote of the Day”, and refreshed wording while keeping every fact intact.
 ```
 
 ---  
 
-## ❓ **Trivia**
+## ❓ Trivia
 
 > **Q:** Which badge line packs the most tech at once?  
-> **A:** The “Equipment” line that pulls the skillicons.dev sprite.
+> **A:** The “Toolkit” line that pulls the skillicons.dev sprite.
 
 ---  
 
 <div align="center">
   <h3>Last edit</h3>
-  <p>Adopted a space‑mission visual theme, reordered sections, and introduced a “Propulsion Quote”.</p>
+  <p>Switched to a retro‑terminal theme, reordered sections, and added a “Quote of the Day”.</p>
 </div>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:0F172A,50:2563EB,100:7C3AED&section=footer" alt="Footer" />
