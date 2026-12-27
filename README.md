@@ -16,7 +16,7 @@
 
 ---  
 
-## 📡 Contact Beacon
+## 📡 Contact Beacon  
 
 <div style="display:flex; gap:6px; flex-wrap:wrap; justify-content:center;">
 <a href="https://nuiway.tech"><img src="https://img.shields.io/badge/Portfolio-111827?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
@@ -30,7 +30,7 @@
 
 ---  
 
-## 📊 Telemetry Dashboard
+## 📊 Telemetry Dashboard  
 
 | Metric            | Value | Test Conditions |
 |-------------------|-------|-----------------|
@@ -40,14 +40,14 @@
 
 ---  
 
-## 🚀 Mission Log  
+## 🚀 Project Portfolio  
 
 <details open>
 <summary><strong>⚡ Datawave – High‑Freq Time‑Series Ingestion</strong></summary>
 
-- **Objective:** Pipe telemetry into PostgreSQL faster than a photon.  
-- **Outcome:** Sustained **6 071 RPS**, **0 %** failures with **300 VUs** using batch JDBC, worker pools, daily partitions, and BRIN indexes.  
-- **Stack:** <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+- **Goal:** Funnel telemetry into PostgreSQL at photon speed.  
+- **Result:** **6 071 RPS**, **0 %** failures under **300 VUs** using batch JDBC, worker pools, daily partitions, and BRIN indexes.  
+- **Tech Stack:** <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
   <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
 - **Repo:** <a href="httpshttps://github.com/Nurdaulet-no/datawave"><strong>GitHub →</strong></a>
@@ -58,7 +58,7 @@
 
 - **Scope:** Re‑architect a production‑grade commerce core for several private clients.  
 - **Highlights:** Unified catalogue & order sync across marketplaces, WhatsApp‑driven order automation, Excel‑style analytics exports.  
-- **Stack:** <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+- **Tech Stack:** <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
   <img src="https://img.shields.io/badge/REST_API-005571?style=flat-square" alt="REST API" />
   <img src="https://img.shields.io/badge/Private_client_work-64748B?style=flat-square&logo=lock&logoColor=white" alt="Private client work" />
 - **Timeline:** Freelance · 2024‑2025
@@ -69,7 +69,7 @@
 
 - **Concept:** Capture territories on a 3‑D map while keeping player locations private.  
 - **Core:** PostGIS‑driven capture logic, Row‑Level Security, offline‑first sync via Supabase.  
-- **Stack:** <img src="https://img.shields.io/badge/PostGIS-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostGIS" />
+- **Tech Stack:** <img src="https://img.shields.io/badge/PostGIS-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostGIS" />
   <img src="https://img.shields.io/badge/Mapbox-000000?style=flat-square&logo=mapbox&logoColor=white" alt="Mapbox" />
   <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
 - **Repo:** <a href="https://github.com/Skyshmallow/qdam"><strong>GitHub →</strong></a>
@@ -80,7 +80,7 @@
 
 - **Goal:** Private & group chat with durable message history.  
 - **Features:** WebSocket + STOMP transport, JWT auth, Spring Security hardening, Flyway‑managed migrations.  
-- **Stack:** <img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white" alt="Spring Security" />
+- **Tech Stack:** <img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white" alt="Spring Security" />
   <img src="https://img.shields.io/badge/WebSocket-111827?style=flat-square" alt="WebSocket" />
   <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT" />
 - **Repo:** <a href="https://github.com/Nurdaulet-no/cortex-chat-backend"><strong>GitHub →</strong></a>
@@ -142,7 +142,7 @@
 ## 📜 System Log  
 
 ```
-[2026-12-26] Swapped to a newspaper‑style layout, refreshed tone to “mission‑brief”, reordered sections, and kept every factual detail intact.
+[2026-12-27] Swapped to a console‑styled layout with collapsible project blocks, added a clean “Toolkit” sprite row, and refreshed headings while preserving every factual entry.
 ```
 
 ---  
@@ -156,7 +156,7 @@
 
 <div align="center">
   <h3>Last edit</h3>
-  <p>Switched to a newspaper‑style layout and updated wording while preserving all facts.</p>
+  <p>Moved to a console‑styled layout with collapsible sections and a streamlined toolkit row; wording tweaked for consistency.</p>
 </div>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:0F172A,50:2563EB,100:7C3AED&section=footer" alt="Footer" />
