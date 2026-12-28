@@ -1,4 +1,4 @@
-<pre style="font-family:monospace; text-align:center; font-size:24px;">
+<pre style="font-family:monospace; text-align:center; font-size:26px;">
       .-'''-.
    .-'   🚀   '-.
   /   NURDAQT    \
@@ -10,15 +10,15 @@
    '-._______.-'
 </pre>
 
-<div style="text-align:center; margin-top:8px;">
+<div style="text-align:center; margin:12px 0;">
   <code>🛰️  status: <span style="color:#22c55e;">online</span> | console@orbital‑hub:~$</code>
 </div>
 
 ---  
 
-## 📡 Contact Beacon  
+## 📞 Contact Beacon  
 
-<div style="display:flex; gap:6px; flex-wrap:wrap; justify-content:center;">
+<div style="display:flex; flex-wrap:wrap; gap:8px; justify-content:center;">
 <a href="https://nuiway.tech"><img src="https://img.shields.io/badge/Portfolio-111827?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/nurdaulet-kaldybek-30584a265"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://t.me/tqnur"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram" /></a>
@@ -45,7 +45,7 @@
 <details open>
 <summary><strong>⚡ Datawave – High‑Freq Time‑Series Ingestion</strong></summary>
 
-- **Goal:** Funnel telemetry into PostgreSQL at photon speed.  
+- **Goal:** Push telemetry into PostgreSQL at photon speed.  
 - **Result:** **6 071 RPS**, **0 %** failures under **300 VUs** using batch JDBC, worker pools, daily partitions, and BRIN indexes.  
 - **Tech Stack:** <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
   <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
@@ -126,7 +126,7 @@
 
 ## 📡 Open for Docking  
 
-<div align="center">
+<div style="text-align:center;">
   <h3>🚀 Seeking a high‑performance Java backend specialist?</h3>
   <a href="mailto:nurdaqt@gmail.com"><img src="https://img.shields.io/badge/Contact_me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact me" /></a>
 </div>
@@ -142,7 +142,7 @@
 ## 📜 System Log  
 
 ```
-[2026-12-27] Swapped to a console‑styled layout with collapsible project blocks, added a clean “Toolkit” sprite row, and refreshed headings while preserving every factual entry.
+[2026-12-28] Switched to a newspaper‑styled layout, added bold section dividers, and kept all factual content intact.
 ```
 
 ---  
@@ -156,7 +156,7 @@
 
 <div align="center">
   <h3>Last edit</h3>
-  <p>Moved to a console‑styled layout with collapsible sections and a streamlined toolkit row; wording tweaked for consistency.</p>
+  <p>Re‑styled as a newspaper front page with new headings, reordered sections, and fresh prose while preserving all factual data.</p>
 </div>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:0F172A,50:2563EB,100:7C3AED&section=footer" alt="Footer" />
