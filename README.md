@@ -1,19 +1,19 @@
 <pre style="font-family:monospace; text-align:center; font-size:24px;">
-   _____   _   _   _____   _____   _____  
-  / ____| | \ | | |  __ \ |  __ \ |  __ \ 
- | |  __  |  \| | | |__) || |__) || |__) |
- | | |_ | | . ` | |  ___/ |  ___/ |  ___/ 
- | |__| | | |\  | | |     | |     | |     
-  \_____| |_| \_| |_|     |_|     |_|     
+ ███╗   ██╗███████╗██████╗  █████╗ ██╗   ██╗ █████╗ ████████╗
+ ████╗  ██║██╔════╝██╔══██╗██╔══██╗██║   ██║██╔══██╗╚══██╔══╝
+ ██╔██╗ ██║█████╗  ██████╔╝███████║██║   ██║███████║   ██║   
+ ██║╚██╗██║██╔══╝  ██╔══██╗██╔══██║██║   ██║██╔══██║   ██║   
+ ██║ ╚████║███████╗██║  ██║██║  ██║╚██████╔╝██║  ██║   ██║   
+ ╚═╝  ╚═══╝╚══════╝╚═╝  ╚═╝╚═╝  ╚═╝ ╚═════╝ ╚═╝  ╚═╝   ╚═╝   
 </pre>
 
 <div style="text-align:center; margin:12px 0;">
-  <code>🛰️  hub@galaxy‑core:~$ <span style="color:#22c55e;">online</span></code>
+  <code>💾 system@core:~$ <span style="color:#22c55e;">online</span></code>
 </div>
 
 ---  
 
-## 📡 Contact Signals  
+## 🛰️ Contact Signals  
 
 <div style="display:flex; flex-wrap:wrap; gap:8px; justify-content:center;">
 <a href="https://nuiway.tech"><img src="https://img.shields.io/badge/Portfolio-111827?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
@@ -27,7 +27,7 @@
 
 ---  
 
-## 📈 Performance Dashboard  
+## 📊 Performance Dashboard  
 
 | Metric            | Value | Test Conditions |
 |-------------------|-------|-----------------|
@@ -37,7 +37,7 @@
 
 ---  
 
-## 🎬 Showreel  
+## 🗂️ Showreel  
 
 <details open>
 <summary><strong>⚡ Datawave – High‑Freq Time‑Series Ingestion</strong></summary>
@@ -85,7 +85,7 @@
 
 ---  
 
-## 🗂️ Experience Log  
+## 🧭 Experience Log  
 
 | Period | Role | Achievements |
 |--------|------|--------------|
@@ -124,27 +124,27 @@
 ## 🚀 Availability  
 
 <div style="text-align:center;">
-  <h3>Looking for a high‑performance Java backend specialist?</h3>
+  <h3>Seeking high‑performance Java backend challenges?</h3>
   <a href="mailto:nurdaqt@gmail.com"><img src="https://img.shields.io/badge/Contact_me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact me" /></a>
 </div>
 
 ---  
 
-## 💡 Daily Insight  
+## 💭 Daily Insight  
 
 *“Premature optimization is the root of all evil… unless it yields 6 k RPS.”*  
 
 ---  
 
-## 📖 System Log  
+## 📜 System Log  
 
 ```
-[2027-01-01] Switched to a cinematic‑poster layout with bold ASCII banner and reordered sections for a fresh visual vibe.
+[2027-01-02] Swapped to a retro‑terminal theme with a new ASCII banner and reshuffled sections for a fresh visual vibe.
 ```
 
 ---  
 
-## ❓ Fun Fact  
+## ❔ Fun Fact  
 
 > **Q:** Which badge line packs the most tech at once?  
 > **A:** The “Arsenal” line that summons the skillicons.dev sprite.
@@ -153,7 +153,7 @@
 
 <div align="center">
   <h3>Last edit</h3>
-  <p>Switched to a cinematic‑poster layout with bold ASCII banner and reordered sections for a fresh visual vibe.</p>
+  <p>Swapped to a retro‑terminal theme with a new ASCII banner and reshuffled sections for a fresh visual vibe.</p>
 </div>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:0F172A,50:2563EB,100:7C3AED&section=footer" alt="Footer" />
